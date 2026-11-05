@@ -1,4 +1,4 @@
-#  Star Atlas
+#  Altrix
 
 <p align="center">
   <img src="https://img.shields.io/badge/Node.js-v22-brightgreen" />
@@ -14,11 +14,11 @@
 
 # Overview
 
-Cyntra is an immersive decentralized metaverse and blockchain gaming ecosystem built with modern Web3 technologies.
+Altrix is an immersive decentralized metaverse and blockchain gaming ecosystem built with modern Web3 technologies.
 
 The platform combines multiplayer gameplay, NFT ownership, blockchain integration, AI systems, and real-time interactions to create a scalable next-generation gaming experience.
 
-Cyntra enables players to:
+Altrix enables players to:
 
 -  Explore virtual worlds
 -  Play multiplayer games
@@ -158,8 +158,8 @@ Before starting, install the following:
 ## Clone Repository
 
 ```bash
-git clone https://github.com/RareEvo-TechHub/Cyntra.git
-cd Cyntra
+git clone https://gitea.com/RareEvo-Tech-Hub/Altrix.git
+cd Altrix
 ```
 
 ---
@@ -215,7 +215,7 @@ http://localhost:7777
 
 # Wallet Integration
 
-Cyntra supports:
+Altrix supports:
 
 - MetaMask Wallet
 - Coinbase Wallet
@@ -263,7 +263,7 @@ Players can securely:
 
 # Security
 
-Cyntra follows modern Web3 security practices:
+Altrix follows modern Web3 security practices:
 
 - Wallet-based authentication
 - Encrypted sessions
