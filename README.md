@@ -37,7 +37,7 @@ Altrix enables players to:
 -  NFT Asset Ownership
 -  NFT Marketplace
 -  Real-Time Multiplayer Sync
--  Live Chat & Social Features
+-  Live Chat & Social Feature
 -  Global Leaderboards
 -  Player Statistics
 -  AI-Powered Systems
