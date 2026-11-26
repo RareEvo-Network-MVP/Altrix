@@ -158,7 +158,7 @@ Before starting, install the following:
 ## Clone Repository
 
 ```bash
-git clone https://gitea.com/RareEvo-Tech-Hub/Altrix.git
+git clone https://github.com/RareEvo-Network-MVP/Altrix.git
 cd Altrix
 ```
 
